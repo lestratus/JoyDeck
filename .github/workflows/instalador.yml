@@ -1,0 +1,62 @@
+name: Gerar instalador
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['*.py', 'ui.html', 'icone.ico', 'instalador.iss', '.github/workflows/instalador.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      # o pacote vgamepad tentaria abrir o instalador do driver durante o pip
+      VGAMEPAD_SKIP_VIGEMBUS_INSTALL: 'true'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Instalar bibliotecas
+        run: python -m pip install pygame-ce==2.5.9 vgamepad==0.2.0 pyinstaller
+
+      - name: Baixar e conferir os drivers
+        shell: bash
+        run: |
+          mkdir -p drivers
+          curl -fL -o drivers/ViGEmBus_1.22.0_x64_x86_arm64.exe https://github.com/nefarius/ViGEmBus/releases/download/v1.22.0/ViGEmBus_1.22.0_x64_x86_arm64.exe
+          curl -fL -o drivers/HidHide_1.5.230_x64.exe https://github.com/nefarius/HidHide/releases/download/v1.5.230.0/HidHide_1.5.230_x64.exe
+          python -c "import instalador as i, sys; sys.exit(not all(map(i.confere, i.DRIVERS)))"
+
+      - name: Gerar o programa
+        run: python -m PyInstaller --noconfirm --onefile --noconsole --name JoyDeck --icon icone.ico --add-data "ui.html;." --add-data "drivers;drivers" --collect-all vgamepad --collect-all pygame --hidden-import pygame._sdl2.controller app.py
+
+      - name: Gerar o instalador
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress }
+          & $iscc instalador.iss
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: JoyDeck-Instalar
+          path: instalador/JoyDeck-Instalar.exe
+
+      - name: Publicar no Releases
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          versao="v$(grep -oP '^AppVersion=\K[0-9.]+' instalador.iss)"
+          if gh release view "$versao" >/dev/null 2>&1; then
+            echo "::notice::$versao ja foi publicada. Aumente o AppVersion no instalador.iss para publicar outra."
+          else
+            gh release create "$versao" instalador/JoyDeck-Instalar.exe --target "$GITHUB_SHA" --title "JoyDeck ${versao#v}" --notes "Baixe o JoyDeck-Instalar.exe e execute. Windows 10 ou 11 de 64 bits."
+          fi
