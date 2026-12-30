@@ -36,6 +36,14 @@ jobs:
       - name: Gerar o programa
         run: python -m PyInstaller --noconfirm --onefile --noconsole --name JoyDeck --icon icone.ico --add-data "ui.html;." --add-data "drivers;drivers" --collect-all vgamepad --collect-all pygame --hidden-import pygame._sdl2.controller app.py
 
+      - name: Conferir o que foi embutido
+        shell: bash
+        run: |
+          pyi-archive_viewer -l -r -b dist/JoyDeck.exe > conteudo.txt
+          for item in ViGEmClient.dll vgamepad.win.virtual_gamepad pygame._sdl2.controller SDL2.dll ui.html ViGEmBus_1.22.0 HidHide_1.5.230; do
+            grep -q "$item" conteudo.txt && echo "ok $item" || { echo "::error::faltou $item"; exit 1; }
+          done
+
       - name: Gerar o instalador
         shell: pwsh
         run: |
