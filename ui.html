@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>JoyDeck</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAS9UlEQVR4XuVbeXCd1XX/3fstb5eszZblTbZsA6bYBGxSCBjINEwhCTCBTDv0D8pQQiC0TJvSlP6RktBCS5IhQ5kQmGYIGQMNLbiltSEmgCGEEMzSYhZjy5tkybJkrU9v+bZ7O+fc96Qn+Um24TlhnDPztHzvW+4595zf+Z1z7ydQXSwAEX3V1HRKxo4FnwdAn7UAFgDIzHDdb1uyAHoAvAFgU+g5mwYHP6RjJBM6VYqoMmI+saWlJS3tzM0Q+IoQogN8qobW+ret5KwiBI1zYqy7ofGQCrM/GBgYGK9mhOkGsAGE8xZ0XAzgh1LIlVorUlqx9oAs3f2TLDROGq8QQkghJJRWOwF89VDP7hcBo2NZAVKoJBfyF3Nbl90ogOcFsFKpMNRmyuk88oxqHvNJExojjVXS2EkH0oV0It2M8qwrS1khdvu589u/Ii37Qa1Uecbp+MkghGdCSClVFN7Yf3DfQ+VwKFsram1tXw/L2lpydzpe4R0nhfCkUlggii7q69v3MhmBFW1pWZUUTvEdKcRSrTVZ62SZ+ekSCSEspfVeHcRXDwy8n6dZVnCKN1nSWqq1InA4WZXnVEg6kq6kM+kuKM9bseBdKcSiCsA7mUVRelBad0ee83u2HQsvE0IsLsX+yRb31YSyg5JCLBax8DIb0JdTxgB+MwyHUEdAcLIuC2Va+v83SLE0IDSgLreh9ToIfcJRv8xDRyOFUGs2QllsAbhCwBHCkA1BBiLWaYxyAgwjKSGQ7rYWoq00+SeM5NCsZyOFmJD4XCaFdck4mh0bRaXQ6QXY7fno8gMMhBFGlTGQhDGIKwBbCMgJz6mJYQR7nRBtZPzUiUQ8Un4kVFifSeLv5zfjrEScFauc16LSGIkUDgYh9voBdnk+dno+9ngBeoIAQ2GEQqQ5kdOA6Xr6EJ0z3J8C+PjDiHQX89qWnQAPM1JW/qqGDB5c1ApLCPYEGmqlu8mSMqyYNGFAZCSvNAbDCAf8ALv9gI2yq+hjnx+gLwg5nPwSdE0JIyGgSgY5mpwwA1A6IQVOT8SweflChllPa3ZnQ8IFICkUCYvIKKV457g3GEEGpPMnwgBAoIGsUugPQuz3Q3T6PnYWfXR6Prr9EIdCY5i0FIhJgego0ztRFNRaSL8QGl+f24iMlOzGlcprzwPo47oQsRh7BJtm8gdLoDV8zlHGSOQt5CGLXQcdMReXiCSfR2FEih8IQvw8m8PDg6McPvWWnNUIJ8QDSAeabRrkluWLEGNUr5j1YhHWqafCWrEC0QcfINq7F7CsY87E5UklTGAPYpAURPPgSoG4kNjvB/iLA4fYGHNmMcIJ8QBC7EBprIy5aLAsjntJB33fNFSKRcRvuAHO2WdDj41h7NprobPZyZA4ilSWsGy4MISOIkSxGPJKIatDzLUtbGhvw9V7evCrXAEZq3o4nBDmRymsoDSWx1w4gjMuEASQCxfCPuMMyMWLYc2bB0QR1OHDUP39/P1xC3lWoQCRTMJqbQXyeVaIwDSnNGICuGdBC+NBSI5S5QE19wAawLhSOCMRww3N9RhXmt2TgC55++2wTz+dZ12kUmb2pISzfj1Uby/UgQPGC2aTMnhKCZ3LwV61Cqk77oCYMwfFDRtQfOQRNoitFMYihdWJGL5Qn8aGoTE02BaiaYS35h7AaK6Bu9pa0O46jAUiiiDq6mB1dJgEUFdnlKdU2d6O9N13I/PQQ5Dt7QYcZzICI2sIPTICPTpqQumaayBbWxlIE9deS7U9exadW2YbF2YMUFbjlDU1QJnxXVKXYsZHyM9qWhZ0Po/8PffAe/JJRPv3l8YzmaNIAcIIJjbVyhI6HgQQ9fVI3HILEtdfDzgOwh07JtJq1NUFPTzMYUH3EFKy67c5DuKSuMGRrlXjEBAc71c3ZHi8E1FHCkkJ/7nn4P30p0jdeSeshQs5LAoPPADE4/y36unhtDhTXaaVQur22+Gcc86EJ+W/9z2+VjY3o/jYYxBNTbCXLkW4fbtJs2TYWUhRzQxA+vpKYZ5tM92lvEzAXykinYawLNirVxuvCEN4mzZBDw4aPkC4MJMoBRGPw1q+fCL1WatWAbaN4uOPQ4+Pw16zBpnvf59DLNi2DWOEOdDopucojaR9ZCaoWQgw0GtggWOjxbaYwByBuhSbRFo2bEDw8svwnnrKuHVLi8GF2YQMlsuh+OMfQxeLjAHFH/2Ijwnb5mfFLrvM3Mfz4KxbB9nRAVH0sMMLTJ+8Sh6omQeQRNDMvKi0LVYzAIWC63Io+Fu2sBfQrJIncDO/dA3hwAQzLAt5QCIBb+NGhNu2seJ0LP2d7/A98vfdB3/rVsSuuordPtqzB6q7G9p1sdx1GItMuTRVamoAEmZnswkpmU5PnqEUFzJUKpPhiPBSOUz0l34Tly/XBoQrlOKIN5DLp7/7XTgXXMD3SjU1IXvddcjeeiusJUsQvPoqBHlMPI7zUwk02xYKWpcMMSk1NQBx/cNhhDwVPbM1MnjZAawcecxdhwbxWq6Atck48/uOmIOFjoMm22IGV64OiV0SzijH4QxQaUhJ+JJOI3z7bYSvv86GkrEYAqVY+fmOjQ89n8dY6Qc1MwCpRDPY7QdcvhINJovPBDI0CGKJg1GEx4fGsNv3sTWbZ8MkpECjbWGB42BZzOF7rYi5WOo6rEiCSktLcgZJ3nYbh1Xh/vsZG9gopQqTfpfHleF6wNQNlVIzA5CQdal+fz6bx5pEDOOhMiywipB7N9g2Hh4Ywv4gRKvjTNTwhAUjYYT+IMLruQKHBd07JSVaHRuPtbdhaTyB4o4dyN50EyvFyicSTJQqhZ5O9zOgfORYapYFOP61RkoKPDw4gr4wQkIeWYrSMAJINDgu3vND3Ns/gpTQ8MMAoVKIaEjCKiksmL422zbqS+yw1w9ZGUmzSQqXDEwuP50/lBc1qS6giSGsmQ6DNTUA3ZwY1x4/wN/0DCAuLSRtG5GwoIR5lK0CNKs89o/14093vIehYhYxOw6ZmANhu1DeKCJvlPp11MBnt2UwrFiro1qDOUYJS4z1j4RfGg81RajNRu02CtHpBqhBCBA0m6RFvwjY5lgC/zE0DD/I44659ehwbWhpIWclMZyYi5edFtzl1mHoM+04tXklRN0iWE4CKsjDG/wQYx9sxHjnM4C0ISxihkY5CqdcFGFXMcB5qQQ3SabHdKWQR1J2eSGb46Ks2SZqPNUEx98QEXJKIxIqhFYBdBRAq8jkcCcBN9GIfLIV81uW45LFZ8JtXI598TYMxlswaGUQc2zEpalb6DpWku5NRZIAxnc9g4Nb/hrKz0JYRGcV9xQJG6jH+PCS+Riu7DJNE1KTsgcB8ed2dXN36ON5gKCOjYLyc9DKNzNiuZCxejjpdrj1S1hJt3EF3IZlsDML4CabEdkuXiw1/GwVwdEh0tqH9oqc6y1JnmPAieygArMynznlUliJJnQ/9SdsZHo+zWjaktgylsM7BQ+r4i6yEQHkVO3pcQyyjo1/7h3gLjNllemlMMmxeQA93BuDsGNItJ6JWPNpRtHGDjj1S2AnWyBd4vklHFIoeURIf5S2lZiYJqkkyTnPeDF1ilLUwSiJjnzY6XoMvvYADm39JuxEA3sKVZxU569PJ/HksgUcctQFKmcbug95CoHno0Nj+FpXH6fVmXqjRzcAbTHxRpFedgmazv1LxOeugbQNdJDX0qDI/UnR8v4hntGJvTrVhb4uBsDV62xceKrEKzsVnvh1iJgzscMHxNt0kMO+x/4Q4fghCOmw+bjdHilcUZ/BvQvncgFGmYGEukFkkIcGR3DnwcNmUWUWUjY7CPLMj6Bx7c2Ye9EdnEOUn0cYFI378IRR2qJ/CBtm0HaaUEbLe8DapRLf+AIpBfz+cgv7BxVe3RlNhIUrA8hkI5ILzsHoe09AxmNscAO0Ek+PZvFuwcMfN9Yx76DHk7tvHBln/lBnUXNu9qW1mQ0gLajiKDKnXIF5F9+BqEgsjYDKghAWETETt8e5rModLWrsRBp1iXJIGBsmHAE/BM5dITGQ1ega0KBmjjOnwwBlBZEp02gCt28fPMxrB/Q9LZRQF7rBps1RsytPMoMBKJ+FsOJz0PKZv4VidkU00rSx6MbZvFmjo7i1aX3jGCafxhhGQMEHK79le4h1yyQuOMXCrzsjvPB+hH/4sosrzrKRLWrc9pjGWz0K6UWfxqCTgNm/MSlkBEL2BCtrRkA7YCgUj7YgUpbqBqC498dQt+xKBrqoOA4hJ5VPusAXP2WjrUHiqW0hz5ZrARFhwkwxXzIcxfi3vuRi1QKJ/3orxLc2+mitFxgaBxY3C1aejJSJC3xpnYtf7syjZcl5aDr36zj8i7tglcCwLGXEnzxwLFMxKVWZIKOyUoi3njklrsnti4HG+Sst3P5FF9eeb/PfA2OaZyykCJnBABT3dM7ln7JxyRkWFjYKfO0PHJyzzMJh2sspNHqGNd49oGCXNun8qjOCbUtEXhFNa29GfP5ZnIZpgmolM2IAIbkVb5gyozTDlLZ2HFQ8S2Qomsmzl0qc1ibx+m6FoZyeMSQo9vOU/CtkOKcxt17g4tMsvNutcMsjHq5ca6N3WGPrBxHScYEwDGAnMmg48zocfObPId1UzbZzzGgASkLKHzdNiJL7ZuLAeStsnLHQID55xKVrLP6Qcv+6NcB9WwI0pAQba0q8KrAym/8vQltDgNWLLPznmyZ8Hr0phiXNkgHwxoc9PPDzgM9Nmn4mh58KAiQXr4edmY+oOAYhZ+04HLPM7AEQzMtpAKToWEHj+gsd/lRKZeOTMOFoQsb8ly0BbCvEeBG46FTJyhMniDvA+Ssl3t4XoT4JNogRUSJGrYg1nYJc1ysQlnPMa4mzSVUDMI4IiTB/uLzrlu8xSNuNpwmd+rN3Iry9X2HbnoizQrX++4QqwgAcwWXc1ni/F3inS2H1Ysnh8Px7EVxbIDD90wkhZJeWZIpN1Ji30Rwf3lWVqgYwGzgUUkvWM95EimiqxAvvhXAsYGefwkWnWcziSAjNt2yPMK++lBKnDMwQhUqWqGBxgcNs0Cvi1kc9rFkk0TWo0T2oEZ95aQDSSVZtbn5Uqe4BKmKgScw/G4oTqlFsrAD85JUA2aKZxT/6tHns6kUSr3XSzAEBoSN1Xxg8LKav7K5EGCm7cMGTgz+ym9063rgcfhDhpR2Kr0+4hmfMJFQyV+vsfFSpYgDBhMOK18NKNJsSrbStjbCgPiGQigHbuxWe3BYy6j/7ToSYY4DPiqXZa7hOCD2E+QGE2R74w3vgD+2CP9wJf7QLwfBeOHULseSaZyGlhUzcNK1nUp4JThghGOvmPkGt3ls40gAc7rSuRs0IArzJ5M6ko/TvaEHj2xt9PpZ0BRzacagUcp0/Q3HgffjDuxGM7EGQ7UVUGIIOCjxoQnS6r7Di8IZ2Idf1MjIrLp1Cto4EGs3XkCG9wzsg7XhNAJDE1kBuyk4xbpxKqLAIHRYA0WjoXQXD4WaDAOakSnU8r71Z0MpD3/PfgD+0B9JJUMMAQrr8kbT+N7HuWbqhsDD0+n1IL/2sYZpVurY8HeSRiSSynZsQ5g7BTjSWaoOPJ6S7FFr3lhoSpcijhUxT/wfjB0sU+MigpCPk8kx/y19rBemkYCebuI6gv8v5mjahm85PqfujI1huCoXeNzDwyj/BogYnK0shV+qgENxFAax4Bv7wAQy98UNIJ82e9jGFts3TZsFeYjTbzLbRyUUd9oCgwIMTFqWbozyQyYrNzUxy9wlFJt60qS4MtvE5GHrjB+h/6W5INw4rThhiTwConapDVDiM3k1fRZjrNz3CYyq9ZhUKZELqbYTNT5c2sUw4Oceq7WK8czMUr9kfbQe9grAkx2dUGGaQOuZBktfE6jD42r3o+vcvY7zzWYMZURFhvh8j25/A/n+7EoWDb0K6GeNBH19KG3fE03bo2ZutWNBV2i5PUy2NK6dR6H0T2c7NqF91JcI80c+pLLAsbDAhML5rE8P/cZMUNsIc5LtfRb77l7DT8zmbRMVRhON9zBlqqHx5u3xX5DmbJb1Xp4H76QWrif4zC81qDAO/+EcEowd5ANT9nS7lGM33vIXsrv+BjNF5H2GWqHfopvk55AH+8D7m/GQYwaj/Ee5ZVbQiXUln0p3Iu0QQfyBS0V5hEMs8icMgjmDsAHr++88QFQZgJ8wa/iSgKVjJOkbmvuf+Cjqi7u3R64EZxTQZDXmyYwYLyqBZG4lIR9KVdOalhvLbUzO9NEXpKfLGuNXdcv7fIdX+WUg3aVJaGCB/4FX0v/hNeIM7a+mmJ0JmfGmKZPbX5gRtZylwCMRbVsFtPo1niVhdse9/+QbCprW5WrlpzWXW1+ZKQi8TvsQvTkpLkHsI8xIVpwBRdm1mdJFnrpGO8QZ2h4+dm0+EUCXGbm8ohr6pv2/Pg+bFyZe42J7ewaITZ391lt5GLS9w8NbuT5ziZU5zTK/OVmvh/U6/PF2W35nX5/8fRh1VZCF2XbkAAAAASUVORK5CYII=">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#0e1015;color:#f2f4f8;font-family:Inter,system-ui,sans-serif;display:flex;flex-direction:column}
+button,select,input{font-family:inherit;cursor:pointer}
+h1,h2{margin:0;font-family:'Space Grotesk',sans-serif}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:14px 32px;border-bottom:1px solid #232733}
+h1{font-size:22px} h2{font-size:24px}
+.opcoes{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:14px;color:#b7bdcb}
+.info.ok{color:#4ade80}
+.direita{display:flex;align-items:center;gap:10px}
+.bateria{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600}
+.pilha{position:relative;width:30px;height:15px;border:2px solid #b7bdcb;border-radius:4px;padding:1px}
+.pilha::after{content:'';position:absolute;right:-5px;top:3px;width:3px;height:5px;border-radius:0 2px 2px 0;background:#b7bdcb}
+.pilha i{display:block;height:100%;border-radius:1px;background:#4ade80}
+.touch{left:38.1%;top:28.97%;width:23.8%;height:15.86%;border-radius:12px;border:1px solid #4a5268;transition:background-color .1s,box-shadow .15s}
+.touch.on{background:var(--led);box-shadow:0 0 20px 4px var(--led)}
+.touch b{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;box-shadow:0 0 10px 3px var(--led)}
+.vibra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:14px}
+.vibra label{display:flex;align-items:center;gap:10px;min-height:44px}
+.vibra input{width:20px;height:20px}
+.acao:disabled{opacity:.4;cursor:default}
+nav,.seletor{display:flex;gap:4px;background:#171a22;padding:4px;border-radius:14px}
+nav button,.seletor button{height:44px;padding:0 20px;border:0;border-radius:10px;background:transparent;color:#b7bdcb;font-size:14px;font-weight:600}
+nav button[aria-pressed=true],.seletor button[aria-pressed=true]{background:#f2f4f8;color:#0e1015}
+#geral{display:flex;align-items:center;gap:8px;font-size:14px;color:#b7bdcb}
+#geral i{width:10px;height:10px;border-radius:50%;background:#f59e0b}
+#geral.ok i{background:#4ade80}
+main{flex:1;padding:20px 32px;display:flex;flex-direction:column;gap:20px}
+[hidden]{display:none!important}
+#jogadores{display:flex;flex-wrap:wrap;gap:20px}
+section.jogador{--led:#3b82f6;flex:1 1 460px;background:#171a22;border:1px solid #262b38;border-radius:24px;padding:20px 24px;display:flex;flex-direction:column;gap:14px}
+.topo{display:flex;justify-content:space-between;align-items:center}
+.info{font-size:13px;color:#b7bdcb;background:#232834;padding:8px 14px;border-radius:999px}
+.controle{position:relative;width:100%;max-width:460px;margin:0 auto;aspect-ratio:420/290;transition:opacity .2s}
+.off .controle{opacity:.35}
+.controle svg{position:absolute;inset:0;width:100%;height:100%}
+.abs{position:absolute}
+.tecla{display:flex;align-items:center;justify-content:center;border:1px solid #5d6782;background:#3a4155;font-size:12px;font-weight:600;box-shadow:0 3px 0 #141720;transition:transform .08s,box-shadow .15s,background-color .08s}
+.tecla.on{background:var(--led);transform:scale(.84);box-shadow:0 0 20px 4px var(--led)}
+.gatilho{top:0;width:18%;height:15%;border:2px solid #566079;border-radius:16px 16px 6px 6px;background:#1d212c;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600}
+.gatilho i{position:absolute;left:0;right:0;bottom:0;height:0;background:var(--led)}
+.gatilho span{position:relative;text-shadow:0 1px 3px #000}
+.cores{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:14px;color:#b7bdcb}
+.cores>span{margin-right:8px}
+.cor{width:44px;height:44px;border-radius:50%;border:3px solid transparent;box-shadow:inset 0 0 0 4px #171a22}
+.cor[aria-pressed=true]{border-color:#fff}
+input[type=color]{width:44px;height:44px;padding:4px;border:1px solid #394052;border-radius:12px;background:#232834}
+.acao{height:44px;padding:0 20px;border-radius:12px;border:1px solid #394052;background:#232834;color:#f2f4f8;font-size:14px;font-weight:600}
+#mapa{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.cartao{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#171a22;border:1px solid #262b38;border-radius:16px;padding:14px 18px}
+select{height:44px;width:120px;background:#232834;color:#f2f4f8;border:1px solid #394052;border-radius:10px;padding:0 10px}
+.aba{display:flex;flex-direction:column;gap:16px}
+#barra{margin-top:auto;border-radius:20px}
+#aviso{border-color:#f59e0b}
+#aviso small,#barra small{display:block;margin-top:4px;font-size:14px;color:#b7bdcb}
+#chave{flex:none;width:72px;height:44px;border-radius:999px;border:0;padding:4px;display:flex;background:#4a5268}
+#chave i{width:36px;height:36px;border-radius:50%;background:#fff;transition:margin .15s}
+#chave[aria-checked=true]{background:#16a34a}
+#chave[aria-checked=true] i{margin-left:28px}
+#chave:disabled{opacity:.4;cursor:default}
+a{color:#9db4ff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>JoyDeck</h1>
+  <nav>
+    <button data-aba="controles" aria-pressed="true">Controles</button>
+    <button data-aba="mapeamento" aria-pressed="false">Mapeamento</button>
+    <button data-aba="ajustes" aria-pressed="false">Ajustes</button>
+  </nav>
+  <div id="geral"><i></i><span>Conectando...</span></div>
+</header>
+<main>
+  <div id="aviso" class="cartao" hidden>
+    <div><strong id="aviso-titulo"></strong><small id="aviso-texto"></small></div>
+    <button class="acao" id="instalar">Instalar tudo</button>
+  </div>
+  <div id="controles" class="aba">
+    <div class="opcoes">
+      <button class="acao" id="adicionar">+ Adicionar controle</button>
+      <button class="acao" id="remover">− Remover último</button>
+      <button class="acao" id="atualizar">↻ Atualizar</button>
+    </div>
+    <div id="jogadores"></div>
+  </div>
+  <div id="mapeamento" class="aba" hidden>
+    <h2>Mapeamento de botões</h2>
+    <div class="opcoes">
+      <div class="seletor" id="quem"></div>
+      <label>Copiar do <select id="origem"></select></label>
+      <button class="acao" id="copiar">Copiar</button>
+    </div>
+    <div id="mapa"></div>
+    <div><button class="acao" id="restaurar">Restaurar padrão</button></div>
+  </div>
+  <div id="ajustes" class="aba" hidden>
+    <h2>Drivers</h2>
+    <div class="cartao"><span><a href="https://github.com/nefarius/ViGEmBus/releases" target="_blank">ViGEmBus</a> (cria os controles virtuais)</span><span id="vigem"></span></div>
+    <div class="cartao"><span><a href="https://github.com/nefarius/HidHide/releases" target="_blank">HidHide</a> (esconde os originais)</span><span id="hidhide"></span></div>
+  </div>
+  <div id="barra" class="cartao">
+    <div><strong>Esconder controles originais</strong><small id="texto"></small></div>
+    <button id="chave" role="switch" aria-checked="false" aria-label="Esconder controles originais"><i></i></button>
+  </div>
+</main>
+<script>
+const token = new URLSearchParams(location.search).get('token');
+const $ = (s, el = document) => el.querySelector(s);
+const enviar = (c) => fetch('/comando?token=' + token, {method: 'POST', body: JSON.stringify(c)}).catch(() => {});
+// [chave, texto, nome, x, y, largura, altura] num desenho de 420 x 290
+const layout = [
+  ['l1','L1','L1',72,48,76,18], ['r1','R1','R1',272,48,76,18],
+  ['up','▲','Seta cima',80,104,26,28], ['down','▼','Seta baixo',80,156,26,28],
+  ['left','◀','Seta esquerda',51,131,28,26], ['right','▶','Seta direita',107,131,28,26],
+  ['tri','△','Triângulo',312,95,30,30], ['cir','○','Círculo',342,125,30,30],
+  ['crs','✕','Cruz',312,155,30,30], ['sqr','□','Quadrado',282,125,30,30],
+  ['crt','Cr','Create',130,80,24,24], ['opt','Op','Options',266,80,24,24],
+  ['l3','L3','L3',137,157,36,36], ['r3','R3','R3',247,157,36,36]];
+const nomes = [...layout.map(([chave, , nome]) => [chave, nome]), ['tp', 'Clique do touchpad']];
+let editando = 0, ultimo = null;
+const destinos = ['A','B','X','Y','LB','RB','LS','RS','Back','Start','Cima','Baixo','Esquerda','Direita','Nada'];
+const paleta = [['#3b82f6','Azul'],['#ef4444','Vermelho'],['#22c55e','Verde'],['#d946ef','Rosa'],['#f59e0b','Laranja']];
+// sem a porcentagem, mostra so o desenho com o nivel aproximado
+const niveis = {max: 100, full: 100, medium: 55, low: 20, empty: 5};
+function mostrarBateria(el, j) {
+  const exata = j.carga, pct = exata ? exata.pct : niveis[j.bateria];
+  el.hidden = !j.ligado || (pct === undefined && j.bateria !== 'wired');
+  if (el.hidden) return;
+  const carregando = exata ? exata.carregando : j.bateria === 'wired';
+  const texto = exata ? (carregando ? '⚡ ' : '') + exata.pct + '%' : (carregando ? '⚡ Cabo' : '');
+  $('span', el).textContent = texto;
+  Object.assign($('i', el).style, {width: (pct ?? 100) + '%', background: carregando || pct > 30 ? '#4ade80' : pct > 15 ? '#f59e0b' : '#ef4444'});
+  el.setAttribute('aria-label', 'Bateria ' + (pct === undefined ? '' : pct + '% ') + (carregando ? 'carregando' : ''));
+}
+const pct = (v, total) => (v / total * 100) + '%';
+
+const paineis = [0, 1, 2, 3].map((i) => {
+  const s = document.createElement('section');
+  s.className = 'jogador off';
+  s.innerHTML = `<div class="topo"><h2>Jogador ${i + 1}</h2><div class="direita"><div class="bateria" role="img" hidden><div class="pilha"><i></i></div><span></span></div><span class="info">Aguardando controle</span></div></div>
+  <div class="controle">
+    <svg viewBox="0 0 420 290" aria-hidden="true"><g transform="translate(0 30)">
+      <path d="M110 40H310C360 40 385 90 398 170C410 240 355 255 325 210C310 188 295 178 270 178H150C125 178 110 188 95 210C65 255 10 240 22 170C35 90 60 40 110 40Z" fill="#222734" stroke="#394052" stroke-width="2"/>
+      <rect x="160" y="54" width="100" height="46" rx="12" fill="#2b3141"/>
+      <rect x="172" y="106" width="76" height="8" rx="4" style="fill:var(--led)"/>
+      <g fill="#12151c" stroke="#4a5268" stroke-width="3"><circle cx="155" cy="145" r="27"/><circle cx="265" cy="145" r="27"/></g>
+    </g></svg>
+    <div class="abs touch" title="Touchpad"><b hidden></b><b hidden></b></div>
+    <div class="abs gatilho" style="left:17.5%"><i></i><span>L2 0%</span></div>
+    <div class="abs gatilho" style="left:64.5%"><i></i><span>R2 0%</span></div>
+  </div>
+  <div class="cores"><span>Cor do LED</span></div>
+  <div class="vibra"><label><input type="checkbox">Vibração</label><button class="acao tremer">Testar vibração</button></div>
+  <button class="acao testar">Testar animações</button>`;
+  const controle = $('.controle', s), teclas = {};
+  for (const [chave, texto, nome, x, y, w, h] of layout) {
+    const t = document.createElement('div');
+    t.className = 'abs tecla';
+    t.textContent = texto;
+    t.title = nome;
+    Object.assign(t.style, {left: pct(x, 420), top: pct(y, 290), width: pct(w, 420), height: pct(h, 290), borderRadius: w === h ? '50%' : '8px'});
+    controle.append(t);
+    teclas[chave] = t;
+  }
+  const cores = $('.cores', s);
+  const amostras = paleta.map(([cor, nome]) => {
+    const b = document.createElement('button');
+    b.className = 'cor';
+    b.style.background = cor;
+    b.setAttribute('aria-label', nome);
+    b.onclick = () => enviar({tipo: 'cor', jogador: i, cor});
+    cores.append(b);
+    return [cor, b];
+  });
+  const livre = document.createElement('input');
+  livre.type = 'color';
+  livre.setAttribute('aria-label', 'Outra cor');
+  livre.onchange = () => enviar({tipo: 'cor', jogador: i, cor: livre.value});
+  cores.append(livre);
+  $('.vibra input', s).onchange = (e) => enviar({tipo: 'vibra', jogador: i, valor: e.target.checked});
+  $('.tremer', s).onclick = () => enviar({tipo: 'testar_vibra', jogador: i});
+  const painel = {s, teclas, amostras, livre, demo: false};
+  $('.testar', s).onclick = () => {  // so anima a tela, nao manda nada ao jogo
+    painel.demo = true;
+    const lista = Object.values(teclas);
+    lista.forEach((t, n) => {
+      setTimeout(() => t.classList.add('on'), n * 120);
+      setTimeout(() => t.classList.remove('on'), n * 120 + 300);
+    });
+    setTimeout(() => { painel.demo = false; }, lista.length * 120 + 350);
+  };
+  $('#jogadores').append(s);
+  return painel;
+});
+
+const selects = {};
+for (const [chave, nome] of nomes) {
+  const l = document.createElement('label');
+  l.className = 'cartao';
+  l.innerHTML = `<span>${nome}</span><select>${destinos.map((d) => `<option>${d}</option>`).join('')}</select>`;
+  selects[chave] = $('select', l);
+  selects[chave].onchange = (e) => enviar({tipo: 'mapa', jogador: editando, botao: chave, destino: e.target.value});
+  $('#mapa').append(l);
+}
+
+function mostrarMapa(d) {  // abas de jogador, origem da copia e a lista
+  editando = Math.min(editando, d.quantos - 1);
+  if ($('#quem').childElementCount !== d.quantos) {
+    $('#quem').replaceChildren(...Array.from({length: d.quantos}, (_, i) => {
+      const b = document.createElement('button');
+      b.textContent = 'Jogador ' + (i + 1);
+      b.onclick = () => { editando = i; $('#origem').dataset.chave = ''; mostrarMapa(ultimo); };
+      return b;
+    }));
+  }
+  [...$('#quem').children].forEach((b, i) => b.setAttribute('aria-pressed', i === editando));
+  const chave = d.quantos + ':' + editando;
+  if ($('#origem').dataset.chave !== chave) {
+    $('#origem').dataset.chave = chave;
+    $('#origem').innerHTML = [0, 1, 2, 3].filter((i) => i < d.quantos && i !== editando)
+      .map((i) => `<option value="${i}">Jogador ${i + 1}</option>`).join('');
+  }
+  $('#origem').parentElement.hidden = $('#copiar').hidden = d.quantos === 1;
+  for (const [k, sel] of Object.entries(selects)) if (document.activeElement !== sel) sel.value = d.mapas[editando][k];
+}
+
+document.querySelectorAll('nav button').forEach((b) => b.onclick = () => {
+  document.querySelectorAll('nav button').forEach((o) => {
+    o.setAttribute('aria-pressed', o === b);
+    $('#' + o.dataset.aba).hidden = o !== b;
+  });
+});
+$('#instalar').onclick = () => enviar({tipo: 'instalar'});
+$('#adicionar').onclick = () => ultimo && enviar({tipo: 'quantos', valor: ultimo.quantos + 1});
+$('#remover').onclick = () => ultimo && enviar({tipo: 'quantos', valor: ultimo.quantos - 1});
+$('#copiar').onclick = () => enviar({tipo: 'copiar', jogador: editando, de: Number($('#origem').value)});
+$('#atualizar').onclick = () => {
+  enviar({tipo: 'atualizar'});
+  $('#atualizar').textContent = 'Verificando...';
+  setTimeout(() => { $('#atualizar').textContent = '↻ Atualizar'; }, 800);
+};
+$('#restaurar').onclick = () => enviar({tipo: 'restaurar', jogador: editando});
+$('#chave').onclick = () => enviar({tipo: 'esconder', valor: $('#chave').getAttribute('aria-checked') !== 'true'});
+
+function geral(texto, ok) {
+  $('#geral span').textContent = texto;
+  $('#geral').classList.toggle('ok', ok);
+}
+
+new EventSource('/eventos?token=' + token).onmessage = (ev) => {
+  const d = JSON.parse(ev.data);
+  if (!d.jogadores) return;
+  ultimo = d;
+  d.jogadores.forEach((j, i) => {
+    const p = paineis[i];
+    p.s.classList.toggle('off', !j.ligado);
+    p.s.style.setProperty('--led', d.cores[i]);
+    p.s.hidden = i >= d.quantos;
+    $('.info', p.s).textContent = j.ligado ? '● Conectado' : '○ Desconectado';
+    mostrarBateria($('.bateria', p.s), j);
+    $('.info', p.s).classList.toggle('ok', j.ligado);
+    if (!p.demo) for (const [k, t] of Object.entries(p.teclas)) t.classList.toggle('on', !!j.b && j.b.includes(k));
+    const touch = $('.touch', p.s);
+    touch.classList.toggle('on', !!j.b && j.b.includes('tp'));
+    touch.querySelectorAll('b').forEach((ponto, n) => {
+      const dedo = j.dedos && j.dedos[n];
+      ponto.hidden = !dedo;
+      if (dedo) Object.assign(ponto.style, {left: dedo[0] * 100 + '%', top: dedo[1] * 100 + '%'});
+    });
+    $('.vibra input', p.s).checked = d.vibra[i];
+    $('.tremer', p.s).disabled = !j.ligado || !d.vibra[i];
+    p.s.querySelectorAll('.gatilho').forEach((g, n) => {
+      const v = j.t ? j.t[n] : 0;
+      $('i', g).style.height = v + '%';
+      $('span', g).textContent = (n ? 'R2 ' : 'L2 ') + v + '%';
+    });
+    ['l3', 'r3'].forEach((k, n) => {  // o analogico se mexe
+      const t = p.teclas[k];
+      t.style.marginLeft = (j.s ? j.s[n * 2] * 3 : 0) + '%';
+      t.style.marginTop = (j.s ? j.s[n * 2 + 1] * 3 : 0) + '%';
+    });
+    p.amostras.forEach(([cor, b]) => b.setAttribute('aria-pressed', cor === d.cores[i]));
+    if (document.activeElement !== p.livre) p.livre.value = d.cores[i];
+  });
+  mostrarMapa(d);
+  $('#adicionar').hidden = d.quantos >= 4;
+  $('#remover').hidden = d.quantos <= 1;
+  const ligados = d.jogadores.slice(0, d.quantos).filter((j) => j.ligado).length;
+  if (!d.vigem) geral('Falta o ViGEmBus', false);
+  else geral(ligados === d.quantos ? 'Pronto para jogar' : ligados + ' de ' + d.quantos + (d.quantos === 1 ? ' controle' : ' controles'), ligados === d.quantos);
+  $('#vigem').textContent = d.vigem ? '✓ Instalado' : '✗ Não encontrado';
+  $('#hidhide').textContent = d.hidhide ? '✓ Instalado' : '✗ Não encontrado';
+  $('#aviso').hidden = !d.faltam.length;
+  const fase = d.instalacao;
+  $('#aviso-titulo').textContent = fase === 'reiniciar' ? 'Tudo instalado! Reinicie o computador.'
+    : fase === 'instalando' ? 'Instalando...' : 'Falta preparar o Windows';
+  $('#aviso-texto').textContent = fase === 'reiniciar' ? 'Salve o que estiver aberto, reinicie quando quiser e abra o app de novo.'
+    : fase === 'instalando' ? 'Aceite o pedido de administrador. Pode levar alguns minutos.'
+    : fase === 'erro' ? d.erroInstalacao
+    : 'Vai instalar ' + d.faltam.join(' e ') + '. O Windows pede permissão uma vez.';
+  $('#instalar').hidden = fase === 'instalando' || fase === 'reiniciar';
+  $('#chave').setAttribute('aria-checked', d.esconder);
+  $('#chave').disabled = !d.hidhide;
+  $('#texto').textContent = !d.hidhide ? 'Instale o HidHide para usar (veja Ajustes).'
+    : d.erroHid ? 'O HidHide deu erro: ' + d.erroHid
+    : d.esconder ? 'Ativado: o jogo vê só os controles virtuais.'
+    : 'Desativado: o jogo pode ver controles em dobro.';
+};
+</script>
+</body>
+</html>
